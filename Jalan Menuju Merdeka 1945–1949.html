@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jalan Menuju Merdeka 1945–1949</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#efdfbd;--paper:#f9efd6;--ink:#2f2218;--mut:#6f5840;--red:#8e2f22;--gold:#b8862b;--teal:#2e5d5c;--on:#f9efd6;--line:#d3ba88;--sh:0 8px 22px rgba(70,40,15,.18);--s:'Fraunces',Georgia,serif;--g:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.09'/%3E%3C/svg%3E");box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b130d;--paper:#2a1e15;--ink:#f1e2c4;--mut:#bfa27c;--red:#e4806a;--gold:#e2b058;--teal:#74b8ac;--on:#1b130d;--line:#4b3827;--sh:0 8px 22px rgba(0,0,0,.5)}}
+:root[data-theme=dark]{--bg:#1b130d;--paper:#2a1e15;--ink:#f1e2c4;--mut:#bfa27c;--red:#e4806a;--gold:#e2b058;--teal:#74b8ac;--on:#1b130d;--line:#4b3827;--sh:0 8px 22px rgba(0,0,0,.5)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg) var(--g);color:var(--ink);font:400 17px/1.65 'DM Sans',system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:var(--s);line-height:1.15;margin:0 0 .4em}
+h2{font-size:clamp(1.9rem,5vw,3rem)}h3{font-size:1.3rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;display:flex;align-items:center;gap:12px;padding:10px 18px;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{font:900 1.05rem var(--s);color:var(--red);white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{padding:7px 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;font-size:.92rem;white-space:nowrap;transition:background .25s}
+nav a:hover{background:var(--line)}nav a.cur{background:var(--red);color:var(--on)}
+#tg{background:none;border:1px solid var(--line);color:var(--ink);width:36px;height:36px;border-radius:50%;font-size:1.1rem;cursor:pointer}
+.page{display:none;max-width:1040px;margin:0 auto;padding:36px 20px 60px}
+.page.on{display:block}
+.page.on>*{animation:up .7s both}
+.page.on>:nth-child(2){animation-delay:.1s}.page.on>:nth-child(3){animation-delay:.2s}.page.on>:nth-child(4){animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(20px)}}
+.lead{max-width:640px;color:var(--mut)}.mid{margin:0 auto 28px;text-align:center}
+.hero{text-align:center;padding:30px 0 10px;background:radial-gradient(ellipse at 50% 0,rgba(184,134,43,.25),transparent 65%)}
+h1{font-size:clamp(2.4rem,8vw,5rem);font-weight:900;margin-bottom:.3em}
+.stamp{position:relative;width:124px;height:124px;margin:0 auto 20px;display:grid;place-items:center;font:900 1.05rem/1.2 var(--s);color:var(--red);transform:rotate(-8deg)}
+.stamp i{position:absolute;inset:0;border:3px dashed var(--red);border-radius:50%;animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#ty{min-height:3.6em;max-width:540px;margin:0 auto 22px;font-size:1.12rem;color:var(--mut)}
+#ty::after{content:"▍";color:var(--red);animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.btn{display:inline-block;background:var(--red);color:var(--on);padding:12px 26px;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:var(--sh);transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin:30px 0}
+.stats div{text-align:center;padding:16px 8px;border:1px solid var(--line);border-radius:16px 4px 16px 4px;background:var(--paper)}
+.stats b{display:block;font:900 2.6rem var(--s);color:var(--red)}.stats span{font-size:.85rem;color:var(--mut)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{display:block;padding:24px;background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--red);border-radius:6px 20px 6px 20px;box-shadow:var(--sh);color:inherit;text-decoration:none;transition:transform .3s}
+.card:hover{transform:translateY(-6px) rotate(-.6deg)}.card.g{border-top-color:var(--teal)}
+.card span{font-weight:700;color:var(--red)}.card.g span{color:var(--teal)}
+.note{color:var(--mut);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.fc{perspective:900px;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.fi{display:grid;min-height:240px;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.fc:not(.on):hover .fi{transform:rotateY(10deg)}.fc.on .fi{transform:rotateY(180deg)}
+.fi>*{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:6px 22px 6px 22px;padding:20px;border:1px solid var(--line);box-shadow:var(--sh)}
+.fr{background:var(--paper);display:flex;flex-direction:column;justify-content:space-between}
+.fr small{color:var(--gold);font-weight:700}.fr em{color:var(--mut);font-size:.85rem}
+.bk{background:var(--red);color:var(--on);transform:rotateY(180deg);display:flex;align-items:center}.bk p{margin:0;font-size:.95rem}
+.lt{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:4px 16px 4px 16px;margin-bottom:14px;box-shadow:var(--sh);overflow:hidden}
+.lt>button{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:18px 20px;cursor:pointer}
+.lt>button:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
+.lt h3{margin:0}.lt small{color:var(--mut)}
+.lt b{font-size:1.8rem;color:var(--teal);transition:transform .4s}.lt.on b{transform:rotate(45deg)}
+.bd{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s}.lt.on .bd{grid-template-rows:1fr}
+.bd>div{overflow:hidden;padding:0 20px}.lt.on .bd>div{padding-bottom:20px}
+.who{color:var(--teal);font-weight:700;margin:0 0 6px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;font-weight:700}
+.seal{flex:none;width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#c4503d,#7a2318);color:#f7e6c4;font:900 .95rem var(--s);box-shadow:inset 0 0 0 4px rgba(255,255,255,.14),0 4px 10px rgba(0,0,0,.35);transform:scale(0) rotate(-50deg);transition:transform .5s .3s cubic-bezier(.3,1.6,.5,1)}
+.lt.on .seal{transform:scale(1) rotate(-12deg)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 26px}
+.chips button,.sw button{font:inherit;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:8px 18px;border-radius:999px}
+.chips button.act{background:var(--ink);color:var(--bg)}
+.tl{position:relative;--p:0%}
+.tl::before{content:"";position:absolute;left:14px;top:0;bottom:0;width:4px;border-radius:4px;background:linear-gradient(var(--red) var(--p),var(--line) var(--p))}
+.ev{position:relative;margin:0 0 22px 44px;padding:16px 20px;background:var(--paper);border:1px solid var(--line);border-radius:4px 16px 4px 16px;box-shadow:var(--sh);opacity:0;transform:translateY(26px);transition:opacity .6s,transform .6s}
+.ev.in{opacity:1;transform:none}
+.ev::before{content:"";position:absolute;left:-37px;top:20px;width:15px;height:15px;border-radius:50%;background:var(--paper);border:4px solid var(--teal)}
+.ev.f::before{border-color:var(--red)}
+.ev small{font-weight:700;color:var(--mut)}.ev h3{margin:2px 0 6px}.ev p{margin:0 0 8px}
+.tag{font-size:.8rem;font-weight:700;color:var(--teal)}.ev.f .tag{color:var(--red)}
+@media(min-width:800px){.tl::before{left:calc(50% - 2px)}.ev{width:calc(50% - 38px);margin-left:0}.ev::before{left:auto;right:-47px}.ev.r{margin-left:calc(50% + 38px)}.ev.r::before{right:auto;left:-47px}}
+.sw{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px}
+.sw::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--red);transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
+.sw.d::before{transform:translateX(100%);background:var(--teal)}
+.sw button{position:relative;border:0;background:none;padding:10px 22px}.sw button.act{color:var(--on)}
+#cg{display:grid;gap:14px;margin:24px 0}
+.cc{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--red);border-radius:4px 16px 4px 16px;padding:14px 20px;box-shadow:var(--sh);animation:up .5s calc(var(--i)*.1s) both}
+.cc.d{border-left-color:var(--teal)}.cc small{font-weight:700;color:var(--mut)}.cc p{margin:0}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:0 20px 40px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><span class="brand">Jalan Menuju Merdeka</span><nav id="nv"></nav><button id="tg" aria-label="Ganti mode terang atau gelap">◐</button></header>
+<main>
+<section class="page" id="p-beranda">
+<div class="hero"><div class="stamp"><i></i><span>17 AGU<br>1945</span></div>
+<h1>Merdeka Itu Diperjuangkan</h1><p id="ty"></p><a class="btn" href="#fisik">Mulai menjelajah</a></div>
+<div class="stats"><div><b data-n="4">0</b><span>tahun perjuangan</span></div><div><b data-n="2">0</b><span>jalur: senjata dan perundingan</span></div><div><b data-n="2">0</b><span>agresi militer Belanda</span></div><div><b data-n="4">0</b><span>perundingan besar</span></div></div>
+<p class="lead mid">Setelah Proklamasi 17 Agustus 1945, Belanda ingin berkuasa lagi dengan membonceng pasukan Sekutu (AFNEI) lewat lembaga sipil bernama NICA. Indonesia menjawabnya dengan strategi ganda: bertempur di lapangan sekaligus berunding di forum dunia.</p>
+<div class="duo"><a class="card" href="#fisik"><h3>Revolusi Fisik</h3><p>Perlawanan bersenjata untuk membuktikan bahwa Republik Indonesia benar-benar ada dan mampu menjaga wilayahnya.</p><span>Lihat pertempurannya</span></a><a class="card g" href="#diplomasi"><h3>Diplomasi</h3><p>Perundingan untuk meraih pengakuan kedaulatan dan menggalang tekanan dunia lewat PBB.</p><span>Buka surat perundingan</span></a></div>
+</section>
+<section class="page" id="p-fisik">
+<h2>Revolusi Fisik</h2>
+<p class="lead">Perjuangan bersenjata yang membuktikan kepada dunia bahwa Republik Indonesia berdaulat dan sanggup mempertahankan wilayahnya.</p>
+<p class="note">Ketuk kartu untuk membalik dan membaca ceritanya.</p>
+<div class="grid" id="fg"></div>
+</section>
+<section class="page" id="p-diplomasi">
+<h2>Perjuangan Diplomasi</h2>
+<p class="lead">Tujuannya meraih pengakuan kedaulatan secara de jure (resmi menurut hukum) dan membuat dunia menekan Belanda lewat PBB.</p>
+<p class="note">Ketuk sebuah surat untuk membukanya.</p>
+<div id="dl"></div>
+</section>
+<section class="page" id="p-kronologi">
+<h2>Kronologi</h2>
+<p class="lead">Kebuntuan diplomasi memicu pertempuran, sementara perlawanan di lapangan memaksa Belanda kembali ke meja perundingan.</p>
+<div class="chips" id="ch"><button data-k="a" class="act">Semua</button><button data-k="f">Revolusi Fisik</button><button data-k="d">Diplomasi</button></div>
+<div class="tl" id="tl"></div>
+</section>
+<section class="page" id="p-banding">
+<h2>Dua Jalur, Satu Tujuan</h2>
+<p class="lead">Geser pilihan di bawah untuk membandingkan kedua strategi perjuangan.</p>
+<div class="sw" id="sw"><button data-k="f">Revolusi Fisik</button><button data-k="d">Diplomasi</button></div>
+<div id="cg"></div>
+<p class="lead">Perlawanan di lapangan membuat dunia percaya bahwa RI itu nyata, lalu diplomasi mengubah keberanian itu menjadi pengakuan resmi.</p>
+</section>
+</main>
+<footer>Materi: perjuangan mempertahankan kemerdekaan Indonesia 1945–1949</footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const P=["beranda","fisik","diplomasi","kronologi","banding"],N=["Beranda","Revolusi Fisik","Diplomasi","Kronologi","Perbandingan"];
+const F=[["10 Nov 1945","Pertempuran Surabaya","Dipicu ultimatum Sekutu setelah Brigjen Mallaby tewas. Pidato radio Bung Tomo menyalakan semangat arek-arek Suroboyo untuk melawan pasukan Inggris."],
+["20 Nov – 15 Des 1945","Pertempuran Ambarawa","Pasukan TKR di bawah Kolonel Sudirman mengepung dan memukul mundur Sekutu ke Semarang dengan taktik Supit Urang."],
+["23–24 Maret 1946","Bandung Lautan Api","TRI dan rakyat membakar Bandung Selatan sebelum mengungsi, agar bangunan penting tidak dipakai Sekutu dan NICA sebagai markas."],
+["1946","Medan Area dan Puputan Margarana","Rakyat Sumatera Utara menolak batas wilayah sepihak Sekutu. Di Bali, pasukan Ciung Wanara pimpinan I Gusti Ngurah Rai bertempur habis-habisan."],
+["1947 dan 1948","Agresi Militer Belanda I dan II","Belanda menduduki Yogyakarta dan menawan Soekarno-Hatta (Desember 1948). Perjuangan berlanjut lewat PDRI di Bukittinggi, gerilya Jenderal Sudirman, dan Serangan Umum 1 Maret 1949."]];
+const D=[["Linggarjati","10–15 Nov 1946, disahkan 25 Mar 1947","Sutan Sjahrir (RI) dan Wim Schermerhorn (Belanda)","Belanda mengakui kekuasaan de facto (kenyataan di lapangan) RI atas Jawa, Madura, dan Sumatera, serta setuju membentuk negara serikat.","Pengakuan de facto","1947"],
+["Renville","8 Des 1947 – 17 Jan 1948","Di atas kapal perang USS Renville, dimediasi KTN","Wilayah RI menyempit karena harus mengakui Garis Van Mook, sehingga Divisi Siliwangi hijrah dari Jawa Barat ke Yogyakarta.","Wilayah menyempit","1948"],
+["Roem-Royen","14 Apr – 7 Mei 1949","Mohammad Roem dan Herman van Roijen","Disepakati berhentinya tembak-menembak, dibebaskannya para pemimpin RI, kembalinya pemerintahan RI ke Yogyakarta, dan dipercepatnya KMB.","Jalan menuju KMB","1949"],
+["Konferensi Meja Bundar","23 Agu – 2 Nov 1949, Den Haag","Hatta (RI), Sultan Hamid II (BFO), van Maarseveen (Belanda)","Kedaulatan penuh diserahkan kepada Republik Indonesia Serikat (RIS) pada 27 Desember 1949. Status Irian Barat ditunda satu tahun.","Kedaulatan diakui","1949"]];
+const E=[["10 Nov 1945","f","Pertempuran Surabaya","Rakyat Surabaya melawan gempuran Inggris setelah Brigjen Mallaby tewas. Diperingati sebagai Hari Pahlawan."],
+["25 Mar 1947","d","Linggarjati disahkan","Belanda mengakui de facto Jawa, Madura, dan Sumatera, tetapi kemudian melanggarnya."],
+["21 Jul – 5 Agu 1947","f","Agresi Militer Belanda I","Belanda menyerang perkebunan dan pusat ekonomi RI di Jawa dan Sumatera, memicu reaksi keras Dewan Keamanan PBB."],
+["17 Jan 1948","d","Perjanjian Renville","Gencatan senjata di bawah pengawasan KTN yang mempersempit wilayah RI sesuai Garis Van Mook."],
+["19 Des 1948","f","Agresi Militer Belanda II dan PDRI","Belanda menduduki Yogyakarta dan menawan Soekarno-Hatta. Pemerintahan dialihkan ke PDRI di Bukittinggi."],
+["1 Mar 1949","f","Serangan Umum 1 Maret","TNI menduduki Yogyakarta selama enam jam untuk membuktikan kepada dunia bahwa TNI dan RI masih ada."],
+["7 Mei 1949","d","Persetujuan Roem-Royen","Disepakati kembalinya pemerintahan RI ke Yogyakarta dan persiapan menuju KMB."],
+["27 Des 1949","d","Pengakuan kedaulatan","Belanda mengakui kedaulatan penuh Indonesia dalam bentuk RIS, di Amsterdam dan Jakarta."]];
+const C={f:[["Fokus utama","Pertahanan wilayah, pertempuran kota, dan perang gerilya di lapangan."],["Tokoh kunci","Jenderal Sudirman, Bung Tomo, Kolonel A.H. Nasution, I Gusti Ngurah Rai."],["Kelebihan","Menunjukkan daya juang rakyat dan menggagalkan kontrol penuh militer Belanda."],["Kelemahan","Menimbulkan banyak korban jiwa dan persenjataan modern yang terbatas."]],
+d:[["Fokus utama","Perundingan politik, gencatan senjata, dan lobi internasional (PBB)."],["Tokoh kunci","Sutan Sjahrir, Mohammad Hatta, Amir Sjarifuddin, Agus Salim, Mohammad Roem."],["Kelebihan","Menggalang simpati dunia (India, Australia, Liga Arab, PBB) untuk menekan Belanda."],["Kelemahan","Sering memaksa Indonesia menerima kompromi wilayah yang merugikan untuk sementara."]]};
+$("#nv").innerHTML=P.map((p,i)=>`<a href="#${p}">${N[i]}</a>`).join("");
+$("#fg").innerHTML=F.map(c=>`<button class="fc"><span class="fi"><span class="fr"><small>${c[0]}</small><h3>${c[1]}</h3><em>Ketuk untuk membalik</em></span><span class="bk"><p>${c[2]}</p></span></span></button>`).join("");
+$("#fg").onclick=e=>{const c=e.target.closest(".fc");c&&c.classList.toggle("on")};
+$("#dl").innerHTML=D.map((d,i)=>`<div class="lt${i?"":" on"}"><button><span><h3>${d[0]}</h3><small>${d[1]}</small></span><b>+</b></button><div class="bd"><div><p class="who">${d[2]}</p><p>${d[3]}</p><div class="row"><span>${d[4]}</span><span class="seal">${d[5]}</span></div></div></div></div>`).join("");
+$("#dl").onclick=e=>{const b=e.target.closest("button");if(!b)return;const l=b.parentNode,o=l.classList.contains("on");$$(".lt").forEach(x=>x.classList.remove("on"));if(!o)l.classList.add("on")};
+$("#tl").innerHTML=E.map(e=>`<article class="ev ${e[1]}"><small>${e[0]}</small><h3>${e[2]}</h3><p>${e[3]}</p><span class="tag">${e[1]=="f"?"Revolusi Fisik":"Diplomasi"}</span></article>`).join("");
+$("#ch").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#ch button").forEach(x=>x.classList.toggle("act",x==b));let k=0;$$(".ev").forEach(v=>{v.hidden=b.dataset.k!="a"&&!v.classList.contains(b.dataset.k);if(!v.hidden)v.classList.toggle("r",k++%2==1)})};
+$("#ch button").click();
+const io=new IntersectionObserver(a=>a.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.2});
+$$(".ev").forEach(v=>io.observe(v));
+addEventListener("scroll",()=>{const t=$("#tl");if(!t.offsetParent)return;const r=t.getBoundingClientRect();t.style.setProperty("--p",Math.max(0,Math.min(1,(innerHeight*.6-r.top)/r.height))*100+"%")},{passive:true});
+function cmp(k){$("#sw").classList.toggle("d",k=="d");$$("#sw button").forEach(b=>b.classList.toggle("act",b.dataset.k==k));$("#cg").innerHTML=C[k].map((r,i)=>`<div class="cc ${k}" style="--i:${i}"><small>${r[0]}</small><p>${r[1]}</p></div>`).join("")}
+$("#sw").onclick=e=>{const b=e.target.closest("button");b&&cmp(b.dataset.k)};cmp("f");
+let tt;function intro(){const e=$("#ty"),s="Bagaimana Indonesia mempertahankan kemerdekaannya, dengan senjata sekaligus dengan meja perundingan?";clearInterval(tt);let i=0;e.textContent="";tt=setInterval(()=>{e.textContent=s.slice(0,++i);if(i>=s.length)clearInterval(tt)},30);
+$$("[data-n]").forEach(n=>{let v=0;const t=+n.dataset.n,c=setInterval(()=>{n.textContent=++v;if(v>=t)clearInterval(c)},280)})}
+$("#tg").onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark"};
+function go(){const h=location.hash.slice(1),id=P.includes(h)?h:"beranda";$$(".page").forEach(s=>s.classList.toggle("on",s.id=="p-"+id));$$("nav a").forEach(a=>a.classList.toggle("cur",a.hash=="#"+id));scrollTo(0,0);if(id=="beranda")intro()}
+addEventListener("hashchange",go);go();
+</script>
+</body>
+</html>
